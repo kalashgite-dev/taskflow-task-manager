@@ -15,6 +15,30 @@ TaskFlow is a full-stack task manager with secure accounts, deadlines, prioritie
 - Every API request is scoped to the signed-in user, so each user sees only their own tasks.
 - Read the built-in legal pages: Terms of Service, Privacy Policy, Cookies Policy and Contact Us.
 
+## Screenshots
+
+These screenshots come from the real TaskFlow app UI.
+
+### Landing page
+
+![TaskFlow landing page](docs/screenshots/landing.webp)
+
+### Task dashboard
+
+![TaskFlow dashboard with tasks, stats and progress ring](docs/screenshots/dashboard.webp)
+
+### Create a task
+
+![New task modal in TaskFlow](docs/screenshots/new-task.webp)
+
+### Sign in
+
+![TaskFlow sign in page](docs/screenshots/login.webp)
+
+### Create account
+
+![TaskFlow create account page](docs/screenshots/register.webp)
+
 ## Architecture
 
 ```text
